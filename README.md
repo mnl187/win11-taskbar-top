@@ -32,7 +32,7 @@ mod, which is the only reliable free way to do this on 24H2.
 ### Usage
 
 ```powershell
-git clone https://github.com/<you>/win11-taskbar-top.git
+git clone https://github.com/mnl187/win11-taskbar-top.git
 cd win11-taskbar-top
 .\Install-TaskbarTop.ps1
 ```
@@ -94,7 +94,7 @@ który jest jedynym pewnym darmowym sposobem na 24H2.
 ### Użycie
 
 ```powershell
-git clone https://github.com/<ty>/win11-taskbar-top.git
+git clone https://github.com/mnl187/win11-taskbar-top.git
 cd win11-taskbar-top
 .\Install-TaskbarTop.ps1
 ```
